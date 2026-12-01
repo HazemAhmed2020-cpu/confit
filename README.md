@@ -1,3 +1,13 @@
+> **Fork notice** — this is a fork of a team project
+> ([OmarAhmed-123/CONFIT_A](https://github.com/OmarAhmed-123/CONFIT_A)), kept under my account
+> so my work is easy to find.
+> **My contribution:** I built **20 of the app's 34 screens** (product discovery, AI stylist, virtual try-on,
+> wardrobe, cart, checkout, order tracking) in React, TypeScript and Tailwind CSS, and contributed to the
+> Python/FastAPI backend over a 12-model PostgreSQL schema.
+> Details → **[CONTRIBUTIONS.md](CONTRIBUTIONS.md)** · Screens → **[CONFIT_UI_UX-](https://github.com/HazemAhmed2020-cpu/CONFIT_UI_UX-)**
+
+---
+
 # CONFIT (كونفيت)
 ### AI-Powered Luxury Fashion Technology Platform
 
